@@ -34,6 +34,7 @@
 ## Overview
 
 **Alternative Macro & Economic Indices (`altmacro-quant-api`)** transforms 15 unconventional, high-signal physical and behavioral economic series into normalized `0–100` business-cycle scores, rolling `Z-Scores`, regime classifications, Big Mac Purchasing Power Parity (PPP) cross-currency valuations, and 4-crisis historical cosine similarity vectors—delivered over RapidAPI (`https://alternative-macro-economic-indices.p.rapidapi.com`).
+Whole index projuct in (`https://stalter.work/`).
 
 ```text
 Official Institutional Sources ──► Z-Score & 0-100 Normalization ──► RapidAPI Edge Gateway
