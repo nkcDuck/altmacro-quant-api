@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/version-v1.1.0-brightgreen.svg" alt="Version v1.1.0" />
+  <img src="https://img.shields.io/badge/version-v1.2.0-brightgreen.svg" alt="Version v1.2.0" />
   <a href="docs/openapi-1.2.0.json"><img src="https://img.shields.io/badge/OpenAPI-1.2.0-3B82F6.svg" alt="OpenAPI 1.2.0" /></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB.svg" alt="Python 3.10+" />
   <a href="docs/data-governance-and-licensing.md"><img src="https://img.shields.io/badge/Policy-Zero%20Synthetic%20Data-10B981.svg" alt="Zero Synthetic Data" /></a>
@@ -156,5 +156,5 @@ altmacro-quant-api/
 - **License**: Dual-licensed under [`LICENSE`](LICENSE) — **MIT** (repository code & notebooks) and **CC BY 4.0** (derived API outputs).
 
 ### Changelog
-- **v1.1.0 (2026-12-07)**: Updated all 15 official index names, synced free `BASIC` tier to up to 6 recent months, and streamlined documentation.
+- **v1.2.0 (2026-12-07)**: Updated all 15 official index names, synced free `BASIC` tier to up to 6 recent months, aligned release version with OpenAPI 1.2.0, and streamlined documentation.
 - **v1.0.0 (2026-11-25)**: Initial public release with OpenAPI 1.2.0, governance matrix, 7 sanitized response captures, Python/AI agent examples, and 2 Colab notebooks.
