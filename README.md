@@ -88,9 +88,9 @@ Base URL: `https://alternative-macro-economic-indices.p.rapidapi.com` · Spec: [
 
 | Plan | Price | Quota & Rate Limit | Key Unlocks |
 |---|---|---|---|
-| **BASIC** | `$0 / mo` | `50 req/mo` · `5 rpm` | `/v1/health`, `/v1/catalog`, up to **6 recent months** per index + `HTTP 200 previewMode` |
-| **PRO** | `$14.99 / mo` | `3,000 req/mo` · `30 rpm` | Up to **36 months**, `/v1/categories/{category}`, `/v1/regime-summary`, `month`/`asOf`/range filters |
-| **ULTRA** | `$39.99 / mo` | `20,000 req/mo` · `120 rpm` | Up to **120 months**, full `/v1/crisis-similarity` backtests & `/v1/batch` matrix export |
+| **BASIC** | `$0 / mo` | `50 req/mo` · `10 rpm` | `/v1/health`, `/v1/catalog`, up to **6 recent months** per index + `HTTP 200 previewMode` |
+| **PRO** | `$3.99 / mo` | `3,000 req/mo` · `30 rpm` | Up to **36 months**, `/v1/categories/{category}`, `/v1/regime-summary`, `month`/`asOf`/range filters |
+| **ULTRA** | `$9.99 / mo` | `20,000 req/mo` · `120 rpm` | Up to **120 months**, full `/v1/crisis-similarity` backtests & `/v1/batch` matrix export |
 
 Subscribe on **[RapidAPI Hub](https://rapidapi.com/stalter-stalter-default/api/alternative-macro-economic-indices)**.
 
